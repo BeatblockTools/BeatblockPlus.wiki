@@ -28,3 +28,16 @@ Next, I will create a file named `snone.png` inside the folder to match the tabl
 Now when I start the game all of my S ranks in the song select menu will be replaced by fake F ranks.
 
 ![image](https://github.com/user-attachments/assets/387630dc-dd42-4c0a-8842-b008f2dfcf9f)
+
+## Note on Animations
+Animations require an extra `data.json` file to store animation data.
+
+![image](https://github.com/user-attachments/assets/c2130235-1cd9-4736-b245-6a681cd7c3db)
+
+```json
+{
+  "width": 32,
+  "height": 32,
+  "frames": 5
+}
+``` 
