@@ -12,7 +12,7 @@ There are only 2 steps, installing lovely-injector and installing BeatblockPlus.
 
 ## Installing BeatblockPlus
 Next, we will install BeatblockPlus.\
-BeatblockPlus provides utilities for mod developers and an in-game mod menu for users, so it's essential.\
+BeatblockPlus provides utilities for mod developers and an in-game mod menu for users, so it's essential.
 
 **1)** Download [BeatblockPlus](https://github.com/BeatblockTools/BeatblockPlus/releases/latest)\
 **2)** Unzip the downloaded zip file inside the `%AppData%/Beatblock/Mods` folder.\
