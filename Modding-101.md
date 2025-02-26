@@ -1,7 +1,7 @@
 This guide will teach you how to register a mod that appears in the mod menu (but does nothing).
 
 # Creating the Mod
-Open your `%AppData%\beatblock\Mods\` folder and create a new folder inside for your mod.
+Open your `%AppData%/beatblock/Mods/` folder and create a new folder inside for your mod.
 
 Inside the mod folder create a file named `mod.json`. This file will hold data about your mod such as the name, description, author and version.\
 This step is required if you want to upload your mods to the modding discord server.\
