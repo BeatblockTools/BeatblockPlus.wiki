@@ -24,6 +24,6 @@ BeatblockPlus provides utilities for mod developers and an in-game mod menu for 
 You are now ready to download and use mods!
 
 # Uninstalling
-If you don't want to use mods anymore you can simply delete the `version.dll` file and the contents of the `%Appdata%/beatblock/Mods` folder.
-If you want to disable a certain mod temporarily you can create a folder named `disabled` inside your Mods folder and put the mod inside.
+If you don't want to use mods anymore you can simply delete the `version.dll` file and the contents of the `%Appdata%/beatblock/Mods` folder.\
+If you want to disable a certain mod temporarily you can create a folder named `disabled` inside your Mods folder and put the mod inside.\
 Lastly, if you want to disable all mods temporarily you can launch the game with the `--disable-mods` startup argument.
