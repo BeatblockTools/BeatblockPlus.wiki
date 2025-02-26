@@ -12,7 +12,7 @@ There are only 2 steps, installing lovely-injector and installing BeatblockPlus.
 
 ## Installing BeatblockPlus
 Next, we will install BeatblockPlus.\
-BeatblockPlus provides utilities for mod developers and an ingame mod menu for users, so it's essential.\
+BeatblockPlus provides utilities for mod developers and an in-game mod menu for users, so it's essential.\
 
 **1)** Download [BeatblockPlus](https://github.com/BeatblockTools/BeatblockPlus/releases/latest)\
 **2)** Unzip the downloaded zip file inside the `%AppData%/Beatblock/Mods` folder.\
@@ -22,3 +22,8 @@ BeatblockPlus provides utilities for mod developers and an ingame mod menu for u
 
 
 You are now ready to download and use mods!
+
+# Uninstalling
+If you don't want to use mods anymore you can simply delete the `version.dll` file and the contents of the `%Appdata%/beatblock/Mods` folder.
+If you want to disable a certain mod temporarily you can create a folder named `disabled` inside your Mods folder and put the mod inside.
+Lastly, if you want to disable all mods temporarily you can launch the game with the `--disable-mods` startup argument.
