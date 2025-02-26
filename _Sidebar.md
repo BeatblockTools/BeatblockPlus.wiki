@@ -5,3 +5,4 @@
 - **[Modding 101](https://github.com/BeatblockTools/BeatblockPlus/wiki/Modding-101)**
 - **[Adding Custom Assets](https://github.com/BeatblockTools/BeatblockPlus/wiki/Adding-Custom-Assets)**
 - **[Language Files](https://github.com/BeatblockTools/BeatblockPlus/wiki/Language-Files)**
+- **Patching the Game (incomplete)**
