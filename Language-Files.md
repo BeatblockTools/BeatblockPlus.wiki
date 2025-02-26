@@ -260,3 +260,5 @@ If you want to add new languages, the process is the same except you need to tra
   }
   ```
 </details>
+
+If you want to use localization in your mods you can use `loc.get("key")` to retrieve the translation for the current selected language. If the translation is not found it will return "key".
