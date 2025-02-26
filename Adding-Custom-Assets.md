@@ -30,7 +30,7 @@ Now when I start the game all of my S ranks in the song select menu will be repl
 ![image](https://github.com/user-attachments/assets/387630dc-dd42-4c0a-8842-b008f2dfcf9f)
 
 ## Note on Animations
-Animations require an extra `data.json` file to store animation data.
+Animations require an extra `data.json` file to store animation data. Example:
 
 ![image](https://github.com/user-attachments/assets/c2130235-1cd9-4736-b245-6a681cd7c3db)
 
