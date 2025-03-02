@@ -20,7 +20,7 @@ sprites.songselect = {
 		snone = love.graphics.newImage("assets/results/small/snone.png"),
 ```
 the texture for it is stored inside `songselect.grades.snone`. Notice how the table path might not always match the path used inside quotes.\
-To overwrite it, I will create an `assets/textures/results/grades/` folder inside my mod. (You can also have an `assets/sounds/`, `assets/shaders/` or `assets/animations/` folder if you are loading other types of resources.)\
+To overwrite it, I will create an `assets/textures/songselect/grades/` folder inside my mod. (You can also have an `assets/sounds/`, `assets/shaders/` or `assets/animations/` folder if you are loading other types of resources.)\
 Next, I will create a file named `snone.png` inside the folder to match the table path.
 
 ![image](https://github.com/user-attachments/assets/ea0f2de0-2fbd-4f1f-9d72-b651a9c5aef2)
