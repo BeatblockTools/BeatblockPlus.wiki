@@ -1,5 +1,3 @@
-This guide will teach you how to modify the game's language and add new languages.
-
 # Modifying Existing Languages
 - First, open the game's localization file located in `data/localization.json`.
 - Next, find the string you want to modify, I will modify the "Play demo levels" text for demonstration.
