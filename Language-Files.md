@@ -7,7 +7,7 @@
   "owo": "Pway demo levews"
 }
 ```
-- It has 2 translations, one for English and the other for the cursed language. I want to modify the English version so I will create a file named `assets/lang/en.json` file and type the following:
+- It has 2 translations, one for English and the other for the cursed language. I want to modify the English version so I will create a file named `assets/lang/en.json` file in my mod folder and type the following:
 ```json
 {
   "playdemolevels": "My custom text!"
