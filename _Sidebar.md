@@ -6,4 +6,4 @@
 - **[Adding Custom Assets](https://github.com/BeatblockTools/BeatblockPlus/wiki/Adding-Custom-Assets)**
 - **[Language Files](https://github.com/BeatblockTools/BeatblockPlus/wiki/Language-Files)**
 - **[Custom States](https://github.com/BeatblockTools/BeatblockPlus/wiki/Custom-States)**
-- **Patching the Game (incomplete)**
+- **[Patching the Game](https://github.com/BeatblockTools/BeatblockPlus/wiki/Patching-the-Game)**
