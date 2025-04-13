@@ -1,5 +1,3 @@
-This guide will teach you how to add your own states into the game.
-
 # What is a state?
 States are menus. The main menu, song select menu, gameplay itself, etc., are each a state.
 
