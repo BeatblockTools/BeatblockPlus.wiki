@@ -8,4 +8,5 @@
 - **[Language Files](https://github.com/BeatblockTools/BeatblockPlus/wiki/Language-Files)**
 - **[Custom States](https://github.com/BeatblockTools/BeatblockPlus/wiki/Custom-States)**
 - **[Patching the Game](https://github.com/BeatblockTools/BeatblockPlus/wiki/Patching-the-Game)**
+- **[Creating a Mod Config](https://github.com/BeatblockTools/BeatblockPlus/wiki/Creating-a-Mod-Config)**
 - **[Custom Events & Entities](https://github.com/BeatblockTools/BeatblockPlus/wiki/Custom-Events-&-Entities)**
