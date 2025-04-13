@@ -1,5 +1,3 @@
-This guide will teach you how to register a mod that appears in the mod menu (but does nothing).
-
 # Creating the Mod
 Open your `%AppData%/beatblock/Mods/` folder and create a new folder inside for your mod.
 
