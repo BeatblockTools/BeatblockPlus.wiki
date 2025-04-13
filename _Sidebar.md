@@ -1,5 +1,6 @@
 **For users:**
 - **[Installing BeatblockPlus](https://github.com/BeatblockTools/BeatblockPlus/wiki/Installing-BeatblockPlus)**
+- **[Startup Arguments](https://github.com/BeatblockTools/BeatblockPlus/wiki/Startup-Arguments)**
 
 **For Mod Developers:**
 - **[Modding 101](https://github.com/BeatblockTools/BeatblockPlus/wiki/Modding-101)**
